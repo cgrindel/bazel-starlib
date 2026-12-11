@@ -18,10 +18,10 @@ def _prebuilt_buildtools_dependencies():
     maybe(
         http_archive,
         name = "buildifier_prebuilt",
-        sha256 = "4e5627d22359c87f1026354d2bd47832eec1f4d3f4dc42e0ebdb4cce7d5d73c4",
-        strip_prefix = "buildifier-prebuilt-10.1.0",
+        sha256 = "a2b8bf741d4ac37d9533bde1ff0fd4a1461d4b42090faf670950664526583888",
+        strip_prefix = "buildifier-prebuilt-10.3.0",
         urls = [
-            "http://github.com/keith/buildifier-prebuilt/archive/10.1.0.tar.gz",
+            "http://github.com/keith/buildifier-prebuilt/archive/10.3.0.tar.gz",
         ],
     )
 
