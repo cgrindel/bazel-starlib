@@ -62,9 +62,9 @@ def bazel_starlib_dependencies():
     maybe(
         http_archive,
         name = "aspect_bazel_lib",
-        sha256 = "2a5ab58b8c021f10ce81d354e66ec4822b01188a2fa6c57be15c7381f8911ced",
-        strip_prefix = "bazel-lib-3.8.0",
-        url = "https://github.com/aspect-build/bazel-lib/releases/download/v3.8.0/bazel-lib-v3.8.0.tar.gz",
+        sha256 = "1474e4de859880fd53de37805d7d9c928eb9b0361954ce2386b126ea3aeb683a",
+        strip_prefix = "bazel-lib-3.9.1",
+        url = "https://github.com/aspect-build/bazel-lib/releases/download/v3.9.1/bazel-lib-v3.9.1.tar.gz",
     )
 
     _bazeldoc_dependencies()
